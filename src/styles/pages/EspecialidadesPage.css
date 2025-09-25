@@ -1,0 +1,27 @@
+h2{
+    color: white;
+}
+p{
+color: white;
+  font-style:initial;
+ 
+  
+}
+h3{
+    color: white;
+    font-style: italic;
+    text-align: center;
+     border-radius: 3px; 
+  border: 2px solid #999; 
+
+
+}
+h5 {
+    color: white;
+}
+
+.especialidades {
+    border-radius: 5px; 
+  border: 1px solid #999; 
+    margin-top: 1px;
+}

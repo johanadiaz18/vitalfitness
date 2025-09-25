@@ -1,0 +1,31 @@
+nav {
+  background-color:white; 
+  margin-bottom: 1.25rem; /* 20px */ 
+}
+
+nav ul {
+  list-style: none; 
+  margin: 0; 
+  padding: 0;
+  display: flex; 
+}
+
+nav ul li {
+  flex-grow: 1; 
+} /* <-- LLAVE DE CIERRE AGREGADA */
+
+nav ul li a {
+  color: black; 
+  text-decoration: none; 
+  padding: 0.2rem 0.4rem; /* 3px 6px */ 
+  display: block; 
+  text-align: center;
+} /* <-- LLAVE DE CIERRE AGREGADA */
+
+nav ul li a:hover {
+  background-color: rgba(0, 0, 0, 0.3); 
+}
+
+nav ul li a.activo {
+  background-color: gray;
+}
